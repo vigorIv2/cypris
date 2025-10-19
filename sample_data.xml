@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <application-reference ucid="US-XXXXXXXX-A" is-representative="NO" us-art-unit="9999" us-series-code="01">
+        <document-id mxw-id="ABCD99999999" load-source="docdb" format="epo">
+            <country>US</country>
+            <doc-number>999000888</doc-number>
+            <kind>A</kind>
+            <date>20051213</date>
+            <lang>EN</lang>
+        </document-id>
+        <document-id mxw-id="ABCD88888888" load-source="patent-office" format="patent-office">
+            <country>US</country>
+            <doc-number>66667777</doc-number>
+            <lang>EN</lang>
+        </document-id>
+        <document-id mxw-id="ABCD77777777" load-source="docdb" format="epo">
+            <country>US</country>
+            <doc-number>55554444</doc-number>
+            <kind>B1</kind>
+            <date>20061213</date>
+            <lang>EN</lang>
+        </document-id>
+        <document-id mxw-id="ABCD66666666" load-source="patent-office" format="patent-office">
+            <country>US</country>
+            <doc-number>33332222</doc-number>
+            <lang>EN</lang>
+        </document-id>
+    </application-reference>
+    <application-reference ucid="US-YYYYYYYY-B" is-representative="YES" us-art-unit="8888" us-series-code="02">
+        <document-id mxw-id="ABCD55555555" load-source="docdb" format="epo">
+            <country>US</country>
+            <doc-number>11110000</doc-number>
+            <kind>A</kind>
+            <date>20071213</date>
+            <lang>EN</lang>
+        </document-id>
+        <document-id mxw-id="ABCD44444444" load-source="patent-office" format="patent-office">
+            <country>US</country>
+            <doc-number>99998888</doc-number>
+            <lang>EN</lang>
+        </document-id>
+    </application-reference>
+</root>
